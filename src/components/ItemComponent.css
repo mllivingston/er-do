@@ -1,0 +1,96 @@
+.item {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px;
+  background-color: #fafafa;
+}
+
+.item-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.item-title {
+  flex: 1;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.item-title:hover {
+  background-color: #f0f0f0;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+.item-title-input {
+  flex: 1;
+  padding: 4px 8px;
+  border: 1px solid #4a90e2;
+  border-radius: 3px;
+  font-size: 1rem;
+}
+
+.item-date {
+  font-size: 0.85rem;
+  color: #666;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.item-date:hover {
+  background-color: #f0f0f0;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+.item-date-input {
+  padding: 2px 6px;
+  border: 1px solid #4a90e2;
+  border-radius: 3px;
+  font-size: 0.85rem;
+}
+
+.delete-button {
+  font-size: 1.2rem;
+  padding: 2px 6px;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+.delete-button:hover {
+  opacity: 1;
+}
+
+.steps-list {
+  margin-top: 10px;
+  margin-left: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.new-step-form {
+  margin-top: 10px;
+  margin-left: 28px;
+}
+
+.new-step-input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.new-step-input:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
