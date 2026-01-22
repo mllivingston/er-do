@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { supabase } from '../lib/supabase'
-import { Step } from '../types'
+import type { Step } from '../types'
 import './StepComponent.css'
 
 interface StepComponentProps {

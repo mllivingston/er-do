@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { supabase } from '../lib/supabase'
-import { Item, Step } from '../types'
+import type { Item, Step } from '../types'
 import StepComponent from './StepComponent'
 import './ItemComponent.css'
 

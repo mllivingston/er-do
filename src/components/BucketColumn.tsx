@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { supabase } from '../lib/supabase'
-import { Bucket, Item, Step } from '../types'
+import type { Bucket, Item, Step } from '../types'
 import ItemComponent from './ItemComponent'
 import './BucketColumn.css'
 
